@@ -20,17 +20,17 @@ document.documentElement.setAttribute("data-theme",t)})();</script>
 }
 :root[data-theme="dark"]{
   --card-glass:rgba(28,28,30,.3);
-  --bg:#0b1324;--card:#1c1c1e;--text:#f2f2f7;--muted:#8e8e93;--line:#2c2c2e;
+  --bg:#0a1f14;--card:#1c1c1e;--text:#f2f2f7;--muted:#8e8e93;--line:#2c2c2e;
   --green:#30d158;--green-dark:#30d158;--red:#ff453a;--chip:#173b22;--chip-text:#7ee29a;
   --ring:#3a3a3c;--shadow:none;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{margin:0;background:var(--bg);color:var(--text);min-height:100%}
 body{margin:0;background:transparent;min-height:100vh}
-/* Фон — диагональный градиент: светлая тема — блёклые зелёные оттенки, тёмная — оттенки тёмно-синего.
+/* Фон — диагональный градиент: светлая тема — блёклые зелёные оттенки, тёмная — оттенки тёмно-зелёного.
    Градиенты не умеют плавно перетекать друг в друга, поэтому это два слоя, которые меняются прозрачностью. */
 :root{--grad-light:linear-gradient(135deg,#f7fbef 0%,#dcefe0 45%,#bfe0c9 100%);
-  --grad-dark:linear-gradient(135deg,#071a2e 0%,#10203d 50%,#0a1222 100%)}
+  --grad-dark:linear-gradient(135deg,#07261a 0%,#103823 50%,#081a10 100%)}
 body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;transition:opacity .5s ease}
 body::before{background:var(--grad-light)}
 body::after{background:var(--grad-dark);opacity:0}
